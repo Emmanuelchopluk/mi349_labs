@@ -1,16 +1,18 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <button onclick="clickOMatic()"> Invert</button>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Personal portfolio of Emmanuel Luk, an Information Science student at Michigan State University focused on information technology, user experience, and community impact.">
     <link rel="stylesheet" href="style.css">
     <title>Emmanuel Luk | Portfolio</title>
-    <script src="theme.js"></script>
+    <script src="theme.js" defer></script>
 </head>
 
 <body>
+
+    <button onclick="clickOMatic()"> Invert</button>
 
     <header>
         <h1>Emmanuel Luk</h1>
@@ -20,6 +22,7 @@
                 <li><a href="#hero">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#projects">Projects</a></li>
+                <li><a href="#research">Research</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
@@ -40,126 +43,173 @@
                 Honored to receive the Ferris Global Scholarship award and grateful for the opportunity to keep turning goals into experiences.
             </p>
         </section>
+
         <!-- About -->
-         <section id="about">
+        <section id="about">
             <h2 id="about-heading">About</h2>
             <p>My name is Emmanuel Luk. I'm an Information Science student at Michigan State University, and I believe technology is only as good as the people it actually reaches. I’m passionate about information technology, user experience, and how people interact with digital tools. I enjoy exploring ways to make technology more intuitive, accessible, and meaningful for the people who use it.</p>
         </section>
 
         <section id="projects" aria-labelledby="projects-heading">
-    <h2 id="projects-heading">Projects</h2>
+            <h2 id="projects-heading">Projects</h2>
 
-    <!-- Project 1 -->
-    <article aria-labelledby="campaign-heading">
-        <header>
-            <h3 id="campaign-heading">On the Campaign Trail</h3>
-        </header>
+            <!-- Project 1 -->
+            <article aria-labelledby="campaign-heading">
+                <header>
+                    <h3 id="campaign-heading">On the Campaign Trail</h3>
+                </header>
 
-        <figure>
-            <img src="Campaign-work.jpg" width="600" height="400" alt="Community outreach during the Our Water Our Vote campaign">
-            <figcaption>Community engagement work with Our Water Our Vote in Metro Detroit.</figcaption>
-        </figure>
+                <figure>
+                    <img src="Campaign-work.jpg" width="600" height="400" alt="Community outreach during the Our Water Our Vote campaign">
+                    <figcaption>Community engagement work with Our Water Our Vote in Metro Detroit.</figcaption>
+                </figure>
 
-        <aside>
-            <p><strong>Focus:</strong> Civic engagement, community outreach, public communication</p>
-        </aside>
+                <aside>
+                    <p><strong>Focus:</strong> Civic engagement, community outreach, public communication</p>
+                </aside>
 
-        <details>
-            <summary><strong>Read about my experience</strong></summary>
+                <details>
+                    <summary><strong>Read about my experience</strong></summary>
 
-            <blockquote>
+                    <blockquote>
+                        <p>
+                            Over the course of my campaign work with Our Water Our Vote in Detroit, I connected with
+                            residents and community members about legislation affecting access to clean, affordable water
+                            and energy. The work took me out of the classroom and into neighborhoods, where listening
+                            mattered as much as speaking.
+                        </p>
+                    </blockquote>
+
+                    <ul>
+                        <li>Held meaningful conversations with residents</li>
+                        <li>Organized around community concerns</li>
+                        <li>Translated complex issues into accessible conversations</li>
+                    </ul>
+
+                    <p>
+                        The experience showed me the human side of civic work and taught me that effective advocacy starts
+                        with listening and the willingness to knock on the next door.
+                    </p>
+                </details>
+
+                <footer>
+                    <p><em>Key takeaway: Advocacy begins with listening.</em></p>
+                </footer>
+
+                <hr>
+            </article>
+
+            <!-- Project 2 -->
+            <article aria-labelledby="tanzania-heading">
+                <header>
+                    <h3 id="tanzania-heading">Designing Technology Solutions in Tanzania</h3>
+                </header>
+
+                <figure>
+                    <img src="rift-valley.jpg" width="600" height="400" alt="Emmanuel teaching students in a classroom in Tanzania">
+                    <figcaption>Leading an introductory Python lesson during the Tanzania study abroad program.</figcaption>
+                </figure>
+
+                <aside>
+                    <p><strong>Focus:</strong> Education, global engagement, introductory programming</p>
+                </aside>
+
+                <details>
+                    <summary><strong>Read about my experience</strong></summary>
+
+                    <blockquote>
+                        <p>
+                            During a month-long study abroad program in Tanzania, I worked alongside local schools,
+                            leading activities, assisting with lessons, and teaching students basic computer skills and
+                            introductory Python concepts. We were also involved in several infrastructural development projects. We set up the "ICT4tz" drive on Azure,
+                            organized the content into shared folders by subject and grade level, and
+                            created accounts and permissions for teachers and students. We also
+                            trained staff to upload and find materials on their own.
+                        </p>
+                    </blockquote>
+
+                    <ul>
+                        <li>Taught Python fundamentals</li>
+                        <li>Supported classroom instruction</li>
+                        <li>Built a Cloud program for teachers and students to access course materials</li>
+                    </ul>
+
+                    <p>
+                        What began as a trip I almost talked myself out of became one of the most meaningful experiences
+                        of my college career, leaving me with greater confidence, adaptability, and a stronger interest
+                        in global community engagement.
+                    </p>
+                </details>
+
+                <footer>
+                    <p><em>Key takeaway: Sometimes you have to try things before you feel "ready"</em></p>
+                </footer>
+
+                <hr>
+            </article>
+        </section>
+
+        <section id="research">
+            <h2>LOOM Lab Research</h2>
+
+            <article class="research-item">
+                <h3>Research Assistant, LOOM Lab Michigan State University</h3>
+                <p class="meta">June 2026 to October 2026 Supervisor: Dr. Vigil-Hayes</p>
+
                 <p>
-                    Over the course of my campaign work with Our Water Our Vote in Detroit, I connected with
-                    residents and community members about legislation affecting access to clean, affordable water
-                    and energy. The work took me out of the classroom and into neighborhoods, where listening
-                    mattered as much as speaking.
+                    Motivation
                 </p>
-            </blockquote>
+                 <p>
+                    Community connectivity champions shoulder the responsibility of helping their communities build, manage, and advocate for better connectivity. To do this, they need reliable measurement tools and data collection frameworks. Communities are complex and multifaceted, so the same approach should be applied to collecting and interpreting community data. However, most existing measurement tools and frameworks were designed for regulators and researchers and large operators. They emphasize aggregate, quantitative indicators of access rather than locally defined usage and outcomes. This gap suggests that champions need new tools built or adapted for their context and specific community.  These new tools can help community connectivity champions move beyond simply asking whether a community has internet access to understanding how people access, use, and benefit from having connectivity. For example, a community may have broadband access, but residents may still experience meaningful gaps in connectivity because of a lack of affordable mobile devices. 
 
-            <ul>
-                <li>Held meaningful conversations with residents</li>
-                <li>Organized around community concerns</li>
-                <li>Translated complex issues into accessible conversations</li>
-            </ul>
+                </p>
+
+                <ul>
+                    <li>
+                        Conducted a systematic literature review across ACM Digital Library, writing Boolean queries by
+                        domain (education, health, finance, civic engagement, and more).
+                    </li>
+                    <li>
+                        Screened abstracts against inclusion/exclusion criteria in Covidence and
+                        managed sources in Zotero.
+                    </li>
+                    <li>
+                        Built a codebook to code papers on how they define and measure
+                        meaningful connectivity and whether communities help define it.
+                    </li>
+                    <li>
+                        Helped develop SIGNAL, a toolkit for community broadband champions that
+                        combines surveys, packet tracing, speed tests, and interviews and focus
+                        groups, presented as an ArcGIS StoryMap.
+                    </li>
+                    <li>
+                        Designed a visual abstract for an academic poster on the toolkit's
+                        research motivation.
+                    </li>
+                </ul>
+
+                <p class="tags">Literature review · Qualitative coding · Research design · Digital equity</p>
+            </article>
+        </section>
+
+        <section id="contact" aria-labelledby="contact-heading">
+            <h2 id="contact-heading">Contact</h2>
 
             <p>
-                The experience showed me the human side of civic work and taught me that effective advocacy starts
-                with listening and the willingness to knock on the next door.
+                If you'd like to connect, collaborate, or learn more about my work, feel free to reach out.
             </p>
-        </details>
 
-        <footer>
-            <p><em>Key takeaway: Advocacy begins with listening.</em></p>
-        </footer>
-
-        <hr>
-    </article>
-
-    <!-- Project 2 -->
-    <article aria-labelledby="tanzania-heading">
-        <header>
-            <h3 id="tanzania-heading">Teaching Python in Tanzania</h3>
-        </header>
-
-        <figure>
-            <img src="rift-valley.jpg" width="600" height="400" alt="Emmanuel teaching students in a classroom in Tanzania">
-            <figcaption>Leading an introductory Python lesson during the Tanzania study abroad program.</figcaption>
-        </figure>
-
-        <aside>
-            <p><strong>Focus:</strong> Education, global engagement, introductory programming</p>
-        </aside>
-
-        <details>
-            <summary><strong>Read about my experience</strong></summary>
-
-            <blockquote>
-                <p>
-                    During a month-long study abroad program in Tanzania, I worked alongside local schools,
-                    leading activities, assisting with lessons, and teaching students basic computer skills and
-                    introductory Python concepts.
-                </p>
-            </blockquote>
-
-            <ul>
-                <li>Taught Python fundamentals</li>
-                <li>Supported classroom instruction</li>
-                <li>Built confidence in cross-cultural communication</li>
-            </ul>
-
-            <p>
-                What began as a trip I almost talked myself out of became one of the most meaningful experiences
-                of my college career, leaving me with greater confidence, adaptability, and a stronger interest
-                in global community engagement.
-            </p>
-        </details>
-
-        <footer>
-            <p><em>Key takeaway: Growth happens outside your comfort zone.</em></p>
-        </footer>
-
-        <hr>
-    </article>
-</section>
-
-<section id="contact" aria-labelledby="contact-heading">
-    <h2 id="contact-heading">Contact</h2>
-
-    <p>
-        If you'd like to connect, collaborate, or learn more about my work, feel free to reach out.
-    </p>
-
-    <p>Email: <a href="mailto:Lukemman@msu.edu">Lukemman@msu.edu</a></p>
-</section>
-
-
+            <p>Email: <a href="mailto:Lukemman@msu.edu">Lukemman@msu.edu</a></p>
+        </section>
 
     </main>
 
     <footer>
         <p>&copy; 2026 Emmanuel Luk</p>
     </footer>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/scrollreveal/4.0.9/scrollreveal.min.js"></script>
-<script src="script.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/scrollreveal/4.0.9/scrollreveal.min.js"></script>
+    <script src="script.js"></script>
+
 </body>
 </html>
